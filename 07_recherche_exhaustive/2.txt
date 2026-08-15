@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	double a, b, c, cost, heads;	cin >> a >> b >> c >> cost >> heads;
+	
+	for(double i = 0; i < cost/a; i++)
+	{
+		for(double j = 0; j < cost/b; j++)
+		{
+			for(double y = 0; y < cost/c; y++)
+			{
+				if(i+j+y == heads && i*10+j*5+y*0.5 == cost)
+				{
+					cout << "bull: " << i << " cow: " << j << " son of cow: " << y;
+				}
+			}
+		}
+	}
+	return 0;
+}
